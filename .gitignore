@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+dist/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts
+
+# Model weights (track explicitly if needed)
+
+# Dataset raw images can be large; keep labels & yaml
+DATASET/train/
+DATASET/valid/
+
+# YOLO runs (already committed one set; ignore future unless curated)
+
+# AOI System - User uploads and processed results
+uploads/
+results/
+*.mp4
+*.avi
+*.mov
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+# Keep sample images and model files
+!**/assets/**
+!best.pt
+!pcb-sample-*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebooks checkpoints
+
+.env
+.env.*
+!.env.example
